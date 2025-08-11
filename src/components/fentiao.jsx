@@ -39,7 +39,7 @@ function Qiebian() {
       const num = count - 8;
       total = total + num * 7;
     }
-    if (Number(thickness) === 45 && count >= 7) {
+    if (thickness === "50" && count >= 7) {
       const num = count - 6;
       total = total + num * 7;
     }
